@@ -5,6 +5,11 @@ format:
     css: justify.css
 ---
 
+::: {.callout-note}
+## Cómo citar
+Castillo, J. C., Outerbridge, N., & Urzúa Moreno, T. (2026). *Manual metodológico encuesta EDUMER* [Manual metodológico]. Zenodo. <https://doi.org/10.5281/zenodo.23397531>
+:::
+
 ![](images/edumer.png){.float-end fig-align="right" width="160"}
 
 # Presentación {.unnumbered}
