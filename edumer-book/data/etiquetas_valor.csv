@@ -1,0 +1,429 @@
+base,name,value_label
+db_proc_students,consentimiento,"1. Sí, acepto voluntariamente participar en este estudio | 2. No acepto participar en este estudio"
+db_proc_students,d2,"1. Escuela Capitán José Luis Araneda | 2. Colegio Nuestra Señora del Carmen | 3. Colegio San Alberto | 4. Colegio Santa Isabel de Hungría | 5. Liceo Reina de Dinamarca | 6. Colegio Compañía de María Seminario | 7. Colegio San Francisco de Sales | 8. Liceo Miguel Rafael Prado | 9. Colegio Santa Rosa | 10. Instituto del Puerto, San Antonio | 11. Liceo Santa Teresa de Los Andes | 12. Colegio San Alberto Hurtado"
+db_proc_students,d3_def,1. 6°A | 2. 6°B | 3. 6°C | 4. 7°A | 5. 7°B | 6. 1°A | 7. 1°B | 8. 1°C | 9. 2°A | 10. 2°B | 11. 2°C
+db_proc_students,nivel_estudiante,1. Sexto Básico | 2. Séptimo Básico | 3. Primero Medio | 4. Segundo Medio
+db_proc_students,asignacion,1. Tratamiento | 2. Control
+db_proc_students,tratamiento,1. Colegio Municipal | 2. Colegio Privado
+db_proc_students,control,1. Colegio Municipal | 2. Colegio Privado
+db_proc_students,p1_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_3,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_4,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_5,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_6,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_7,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_8,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_9,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p1_10,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p2_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p2_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p2_3,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p3,Escala numérica de 1 (esfuerzo) a 10 (inteligencia)
+db_proc_students,p4,"Numérica, rango 1.0 a 7.0"
+db_proc_students,p5,1. Menos de lo que merecía | 2. Lo que merecía | 3. Más de lo que merecía | 88. No sabe | 99. No responde
+db_proc_students,p6,"Numérica, rango 1.0 a 7.0"
+db_proc_students,p7,1. Menos de lo que merezco | 2. Lo que merezco | 3. Más de lo que merezco | 88. No sabe | 99. No responde
+db_proc_students,p8_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p8_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p9_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p9_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p9_3,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p9_4,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p9_5,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p9_6,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,check_atencion,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p10_1,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_2,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_3,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_4,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_5,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_6,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_7,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p10_8,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_students,p11_1,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+db_proc_students,p11_2,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+db_proc_students,p11_3,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+db_proc_students,p12_1,1. Sí | 2. No | 99. No responde
+db_proc_students,p12_2,1. Sí | 2. No | 99. No responde
+db_proc_students,p12_3,1. Sí | 2. No | 99. No responde
+db_proc_students,p13_1,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_students,p13_2,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_students,p13_3,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_students,p13_4,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_students,p13_5,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_students,p13_6,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_students,p14,"1. Papá | 2. Mamá | 3. Abuela | 4. Abuelo | 5. Hermana mayor | 6. Hermano mayor | 7. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,p14_otra,Texto abierto
+db_proc_students,p15,1. Menos de 5-10 minutos | 2. Alrededor de media hora | 3. Alrededor de 1 hora | 4. Más de 1 hora | 88. No sabe | 99. No responde
+db_proc_students,p16_o1,0. No | 1. Sí
+db_proc_students,p16_o2,0. No | 1. Sí
+db_proc_students,p16_o3,0. No | 1. Sí
+db_proc_students,p16_o4,0. No | 1. Sí
+db_proc_students,p16_o5,0. No | 1. Sí
+db_proc_students,p16_o6,0. No | 1. Sí
+db_proc_students,p16_o88,0. No | 1. Sí
+db_proc_students,p16_o99,0. No | 1. Sí
+db_proc_students,p16_o1_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,p16_o2_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,p16_o3_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,p16_o4_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,p16_o5_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,p16_o6_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+db_proc_students,s_115_6,Texto abierto
+db_proc_students,p17_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p17_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students,p18_1,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_students,p18_2,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_students,p18_3,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_students,p18_4,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_students,p18_5,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_students,p18_6,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_students,p19,1. Ninguna importancia | 2. Algo de importancia | 3. Mediana importancia | 4. Mucha importancia | 88. No sabe | 99. No responde
+db_proc_students,p20,1. Hombre | 2. Mujer | 3. Otro
+db_proc_students,p21_mes,1. Enero | 2. Febrero | 3. Marzo | 4. Abril | 5. Mayo | 6. Junio | 7. Julio | 8. Agosto | 9. Septiembre | 10. Octubre | 11. Noviembre | 12. Diciembre
+db_proc_students,p21_ano,Numérica (año)
+db_proc_students,p22_1,1. Chile | 2. Otro (¿Cuál?)
+db_proc_students,p22_otro_1,68. Bolivia | 170. Colombia | 214. República Dominicana | 218. Ecuador | 332. Haití | 484. México | 591. Panamá | 604. Perú | 643. Rusia | 724. España | 840. Estados Unidos | 862. Venezuela
+db_proc_students,p22_2,1. Chile | 2. Otro (¿Cuál?)
+db_proc_students,p22_otro_2,32. Argentina | 36. Australia | 68. Bolivia | 76. Brasil | 152. Chile | 170. Colombia | 214. República Dominicana | 218. Ecuador | 332. Haití | 484. México | 591. Panamá | 604. Perú | 643. Rusia | 724. España | 840. Estados Unidos | 858. Uruguay | 862. Venezuela
+db_proc_students,p22_3,1. Chile | 2. Otro (¿Cuál?)
+db_proc_students,p22_otro_3,32. Argentina | 68. Bolivia | 152. Chile | 170. Colombia | 218. Ecuador | 332. Haití | 484. México | 604. Perú | 724. España | 840. Estados Unidos | 862. Venezuela
+db_proc_students,p23,Numérica
+db_proc_students,p24,"1. Mapuche | 2. Aimara | 3. Rapa Nui | 4. Quechua | 5. No, a ninguno de las anteriores | 88. No sabe | 99. No responde"
+db_proc_students,p25,1. Educación Media | 2. Instituto profesional o Centro de Formación Técnica | 3. Una carrera en la Universidad | 88. No sabe | 99. No responde
+db_proc_students,p26,1. No terminó la educación básica | 2. Completó la educación básica | 3. Completó la enseñanza media | 4. Completó estudios en un Instituto Profesional o Centro de Formación Técnica | 5. Completó una carrera en la Universidad | 6. Tiene estudios de posgrado | 88. No sabe | 99. No responde
+db_proc_students,p27,1. No terminó la educación básica | 2. Completó la educación básica | 3. Completó la enseñanza media | 4. Completó estudios en un Instituto Profesional o Centro de Formación Técnica | 5. Completó una carrera en la Universidad | 6. Tiene estudios de posgrado | 88. No sabe | 99. No responde
+db_proc_students,p28,1. Católico | 2. Evangélico | 3. Protestante | 4. Judío | 5. Creyente no adherente | 6. Ateo | 7. Agnóstico | 8. Ninguna | 88. No sabe | 99. No responde
+db_proc_students,p29,1. Nunca | 2. Menos de una vez al año | 3. Una vez al año | 4. Al menos una vez al año | 5. Al menos una vez a la semana | 6. Diario | 88. No sabe | 99. No responde
+db_proc_students,p30,1. Entre 0 y 10 libros | 2. Entre 11 y 25 libros | 3. Entre 26 y 100 libros | 4. Entre 100 y 200 libros | 5. Entre 201 y 500 libros | 6. Más de 500 libros | 88. No sabe | 99. No responde
+db_proc_teachers,p1_1_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_2_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_3_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_4_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_5_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_6_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_7_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_8_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_9_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p1_10_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p2_1_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p2_2_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p2_3_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p3_0_docente,Escala numérica de 1 (esfuerzo) a 10 (inteligencia)
+db_proc_teachers,p3_1_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p3_2_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p4_1_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p4_2_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p4_3_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p4_4_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p4_5_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p4_6_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p5_1_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_2_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_3_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_4_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_5_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_6_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_7_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p5_8_docente,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_teachers,p6_1_docente,1. Sí | 2. No | 99. No responde
+db_proc_teachers,p6_2_docente,1. Sí | 2. No | 99. No responde
+db_proc_teachers,p6_3_docente,1. Sí | 2. No | 99. No responde
+db_proc_teachers,p7_1_docente,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_teachers,p7_2_docente,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_teachers,p7_3_docente,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_teachers,p7_4_docente,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_teachers,p7_5_docente,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_teachers,p7_6_docente,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_teachers,p8_1_docente,1. Sí | 2. No | 99. No responde
+db_proc_teachers,p8_2_docente,1. Sí | 2. No | 99. No responde
+db_proc_teachers,p8_3_docente,1. Sí | 2. No | 99. No responde
+db_proc_teachers,p9_1_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p9_2_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p9_3_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p9_4_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p9_5_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p9_6_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p10_docente,1. Ninguna importancia | 2. Algo de importancia | 3. Mediana importancia | 4. Mucha importancia | 88. No sabe | 99. No responde
+db_proc_teachers,check_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_1_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_2_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_3_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_4_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_5_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_6_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_7_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p11_8_docente,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_teachers,p12_1_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_2_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_3_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_4_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_5_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_6_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_7_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_8_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p12_9_docente,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+db_proc_teachers,p13_docente,1. Hombre | 2. Mujer | 3. Otro
+db_proc_teachers,p14_mes_docente,1. Enero | 2. Febrero | 3. Marzo | 4. Abril | 5. Mayo | 6. Junio | 7. Julio | 8. Agosto | 9. Septiembre | 10. Octubre | 11. Noviembre | 12. Diciembre
+db_proc_teachers,p14_ano_docente,Numérica (año)
+db_proc_teachers,p15_docente,1. Derecha | 2. Centro Derecha | 3. Centro | 4. Centro Izquierda | 5. Izquierda | 6. Independiente | 7. Ninguna | 88. No sabe | 99. No responde
+db_proc_teachers,p16_docente,"1. Mapuche | 2. Aimara | 3. Rapa Nui | 4. Quechua | 5. No, a ninguno de las anteriores | 88. No sabe | 99. No responde"
+db_proc_parents,d2_apoderado,"1. Escuela Capitán José Luis Araneda | 2. Colegio Nuestra Señora del Carmen | 3. Colegio San Alberto | 4. Colegio Santa Isabel de Hungría | 5. Liceo Reina de Dinamarca | 6. Colegio Compañía de María Seminario | 7. Colegio San Francisco de Sales | 8. Liceo Miguel Rafael Prado | 9. Colegio Santa Rosa | 10. Instituto del Puerto, San Antonio | 11. Liceo Santa Teresa de Los Andes | 12. Colegio San Alberto Hurtado"
+db_proc_parents,d3_apoderado,1. 6° Básico | 2. 1° Medio
+db_proc_parents,d3_nueva_apoderado,Texto abierto
+db_proc_parents,consentimiento_apoderado,"1. Sí, acepto voluntariamente que mi hijo(a) participe en este estudio | 2. No acepto que mi hijo(a) participe en este estudio"
+db_proc_parents,d6_apoderado,1. Soy su madre/padre | 2. Soy su abuela/o | 3. Soy su tía/o | 4. Soy su hermana/o | 5. Otro. Cuál:
+db_proc_parents,d6_otro_apoderado,Texto abierto
+db_proc_parents,p1_1_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_2_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_3_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_4_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_5_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_6_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_7_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_8_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_9_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p1_10_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p2_1_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p2_2_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p2_3_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p3_apoderado,Escala numérica de 1 (esfuerzo) a 10 (inteligencia)
+db_proc_parents,p4_1_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p4_2_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p5_1_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p5_2_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p5_3_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p5_4_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p5_5_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p5_6_apoderado,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_parents,p6_1_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_2_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_3_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_4_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_5_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_6_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_7_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p6_8_apoderado,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+db_proc_parents,p7_1_apoderado,1. Sí | 2. No | 99. No responde
+db_proc_parents,p7_2_apoderado,1. Sí | 2. No | 99. No responde
+db_proc_parents,p7_3_apoderado,1. Sí | 2. No | 99. No responde
+db_proc_parents,p8_1_apoderado,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_parents,p8_2_apoderado,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_parents,p8_3_apoderado,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_parents,p8_4_apoderado,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_parents,p8_5_apoderado,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_parents,p8_6_apoderado,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+db_proc_parents,p9_1_apoderado,1. Sí | 2. No | 99. No responde
+db_proc_parents,p9_2_apoderado,1. Sí | 2. No | 99. No responde
+db_proc_parents,p9_3_apoderado,1. Sí | 2. No | 99. No responde
+db_proc_parents,p10_apoderado,1. Ninguna importancia | 2. Algo de importancia | 3. Mediana importancia | 4. Mucha importancia | 88. No sabe | 99. No responde
+db_proc_parents,p11_apoderado,1. Hombre | 2. Mujer | 3. Otro
+db_proc_parents,p12_mes_apoderado,1. Enero | 2. Febrero | 3. Marzo | 4. Abril | 5. Mayo | 6. Junio | 7. Julio | 8. Agosto | 9. Septiembre | 10. Octubre | 11. Noviembre | 12. Diciembre
+db_proc_parents,p12_anio_apoderado,Numérica (año)
+db_proc_parents,p12_1_apoderado,"1. Sin estudios formales | 2. Básica incompleta / primaria o preparatoria incompleta | 3. Básica completa / primaria o preparatoria completa | 4. Media científico humanista o media técnico profesional incompleta / humanidades incompleta | 5. Media científico humanista o media técnico profesional completa / humanidades completa | 6. Instituto técnico (CFT) o instituto profesional incompleto (carreras 1 a 3 años) | 7. Instituto técnico (CFT) o instituto profesional completo (carreras 1 a 3 años) / hasta suboficial de FFAA/Carabineros | 8. Universitaria incompleta (carreras 4 o más años) | 9. Universitaria completa (carreras 4 años o más) / Oficial de FFAA/Carabineros | 10. Postgrado (postítulo, master, magíster, doctor) | 88. No sabe | 99. No responde"
+db_proc_parents,p13_apoderado,1. Derecha | 2. Centro Derecha | 3. Centro | 4. Centro Izquierda | 5. Izquierda | 6. Independiente | 7. Ninguna | 88. No sabe | 99. No responde
+db_proc_parents,p14_apoderado,"1. Mapuche | 2. Aimara | 3. Rapa Nui | 4. Quechua | 5. No, a ninguno de las anteriores | 88. No sabe | 99. No responde"
+db_proc_parents,p15_apoderado,1. Católico | 2. Evangélico | 3. Protestante | 4. Judío | 5. Creyente no adherente | 6. Ateo | 7. Agnóstico | 8. Ninguna | 88. No sabe | 99. No responde
+db_proc_parents,p16_apoderado,1. Nunca | 2. Menos de una vez al año | 3. Una vez al año | 4. Al menos una vez al año | 5. Al menos una vez a la semana | 6. Diario | 88. No sabe | 99. No responde
+db_proc_parents,p17_apoderado,1. Entre 0 y 10 libros | 2. Entre 11 y 25 libros | 3. Entre 26 y 100 libros | 4. Entre 100 y 200 libros | 5. Entre 201 y 500 libros | 6. Más de 500 libros | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_1_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_2_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_3_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_4_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_5_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_6_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_7_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_8_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_9_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p1_10_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p2_1_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p2_2_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p2_3_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p5_o2,1. Menos de lo que merecía | 2. Lo que merecía | 3. Más de lo que merecía | 88. No sabe | 99. No responde
+db_proc_students_w02,p7_o2,1. Menos de lo que merezco | 2. Lo que merezco | 3. Más de lo que merezco | 88. No sabe | 99. No responde
+db_proc_students_w02,p8_1_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p8_2_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p9_1_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p9_2_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p9_3_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p9_4_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p9_5_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p9_6_o2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+db_proc_students_w02,p11_1_o2,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+db_proc_students_w02,p11_2_o2,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_long,p1_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_3,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_4,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_5,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_6,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_7,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_8,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_9,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p1_10,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p2_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p2_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p2_3,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p5,1. Menos de lo que merecía | 2. Lo que merecía | 3. Más de lo que merecía | 88. No sabe | 99. No responde
+edumer_students_long,p7,1. Menos de lo que merezco | 2. Lo que merezco | 3. Más de lo que merezco | 88. No sabe | 99. No responde
+edumer_students_long,p8_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p8_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p9_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p9_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p9_3,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p9_4,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p9_5,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p9_6,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p10_1,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_2,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_3,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_4,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_5,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_6,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_7,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p10_8,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_long,p11_1,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_long,p11_2,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_long,p11_3,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_long,p12_1,1. Sí | 2. No | 99. No responde
+edumer_students_long,p12_2,1. Sí | 2. No | 99. No responde
+edumer_students_long,p12_3,1. Sí | 2. No | 99. No responde
+edumer_students_long,p15,1. Menos de 5-10 minutos | 2. Alrededor de media hora | 3. Alrededor de 1 hora | 4. Más de 1 hora | 88. No sabe | 99. No responde
+edumer_students_long,p16_o1_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_long,p16_o1,0. No | 1. Sí
+edumer_students_long,p16_o2_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_long,p16_o3_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_long,p16_o3,0. No | 1. Sí
+edumer_students_long,p16_o4_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_long,p16_o4,0. No | 1. Sí
+edumer_students_long,p16_o5_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_long,p16_o5,0. No | 1. Sí
+edumer_students_long,p16_o6_orig,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_long,p16_o6,0. No | 1. Sí
+edumer_students_long,p16_o88,0. No | 1. Sí
+edumer_students_long,p16_o99,0. No | 1. Sí
+edumer_students_long,p17_1,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p17_2,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_long,p18_1,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_long,p18_2,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_long,p18_3,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_long,p18_4,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_long,p18_5,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_long,p18_6,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,consentimiento_w01,"1. Sí, acepto voluntariamente participar en este estudio | 2. No acepto participar en este estudio"
+edumer_students_wide,d2_w01,"1. Escuela Capitán José Luis Araneda | 2. Colegio Nuestra Señora del Carmen | 3. Colegio San Alberto | 4. Colegio Santa Isabel de Hungría | 5. Liceo Reina de Dinamarca | 6. Colegio Compañía de María Seminario | 7. Colegio San Francisco de Sales | 8. Liceo Miguel Rafael Prado | 9. Colegio Santa Rosa | 10. Instituto del Puerto, San Antonio | 11. Liceo Santa Teresa de Los Andes | 12. Colegio San Alberto Hurtado"
+edumer_students_wide,d3_def_w01,1. 6°A | 2. 6°B | 3. 6°C | 4. 7°A | 5. 7°B | 6. 1°A | 7. 1°B | 8. 1°C | 9. 2°A | 10. 2°B | 11. 2°C
+edumer_students_wide,nivel_estudiante_w01,1. Sexto Básico | 2. Séptimo Básico | 3. Primero Medio | 4. Segundo Medio
+edumer_students_wide,asignacion_w01,1. Tratamiento | 2. Control
+edumer_students_wide,tratamiento_w01,1. Colegio Municipal | 2. Colegio Privado
+edumer_students_wide,control_w01,1. Colegio Municipal | 2. Colegio Privado
+edumer_students_wide,p1_1_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_1_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_2_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_2_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_3_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_3_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_4_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_4_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_5_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_5_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_6_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_6_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_7_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_7_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_8_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_8_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_9_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_9_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_10_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p1_10_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p2_1_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p2_1_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p2_2_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p2_2_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p2_3_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p2_3_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p5_w01,1. Menos de lo que merecía | 2. Lo que merecía | 3. Más de lo que merecía | 88. No sabe | 99. No responde
+edumer_students_wide,p5_w02,1. Menos de lo que merecía | 2. Lo que merecía | 3. Más de lo que merecía | 88. No sabe | 99. No responde
+edumer_students_wide,p7_w01,1. Menos de lo que merezco | 2. Lo que merezco | 3. Más de lo que merezco | 88. No sabe | 99. No responde
+edumer_students_wide,p7_w02,1. Menos de lo que merezco | 2. Lo que merezco | 3. Más de lo que merezco | 88. No sabe | 99. No responde
+edumer_students_wide,p8_1_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p8_1_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p8_2_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p8_2_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_1_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_1_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_2_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_2_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_3_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_3_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_4_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_4_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_5_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_5_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_6_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p9_6_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p10_1_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_2_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_3_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_4_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_5_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_6_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_7_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p10_8_w01,1. Nada importante | 2. Algo importante | 3. Importante | 4. Muy importante | 88. No sabe | 99. No responde
+edumer_students_wide,p11_1_w01,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_wide,p11_2_w01,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_wide,p11_3_w01,1. Seguro no haré esto | 2. Tal vez haré esto | 3. Probablemente haré esto | 4. Seguro haré esto | 88. No sabe | 99. No responde
+edumer_students_wide,p12_1_w01,1. Sí | 2. No | 99. No responde
+edumer_students_wide,p12_2_w01,1. Sí | 2. No | 99. No responde
+edumer_students_wide,p12_3_w01,1. Sí | 2. No | 99. No responde
+edumer_students_wide,p13_1_w01,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+edumer_students_wide,p13_2_w01,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+edumer_students_wide,p13_3_w01,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+edumer_students_wide,p13_4_w01,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+edumer_students_wide,p13_5_w01,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+edumer_students_wide,p13_6_w01,1. Nunca | 2. Una vez al año | 3. Una vez al mes | 4. Semanalmente | 5. Todos los días | 88. No sabe | 99. No responde
+edumer_students_wide,p14_w01,"1. Papá | 2. Mamá | 3. Abuela | 4. Abuelo | 5. Hermana mayor | 6. Hermano mayor | 7. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p15_w01,1. Menos de 5-10 minutos | 2. Alrededor de media hora | 3. Alrededor de 1 hora | 4. Más de 1 hora | 88. No sabe | 99. No responde
+edumer_students_wide,p16_o1_orig_w01,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p16_o1_w01,0. No | 1. Sí
+edumer_students_wide,p16_o2_orig_w01,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p16_o2_w01,0. No | 1. Sí
+edumer_students_wide,p16_o3_orig_w01,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p16_o3_w01,0. No | 1. Sí
+edumer_students_wide,p16_o4_orig_w01,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p16_o4_w01,0. No | 1. Sí
+edumer_students_wide,p16_o5_orig_w01,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p16_o5_w01,0. No | 1. Sí
+edumer_students_wide,p16_o6_orig_w01,"1. Colegio | 2. Deportes | 3. Política | 4. Películas o series | 5. Juegos | 6. Otro, ¿Cuál? | 88. No sabe | 99. No responde"
+edumer_students_wide,p16_o6_w01,0. No | 1. Sí
+edumer_students_wide,p16_o88_w01,0. No | 1. Sí
+edumer_students_wide,p16_o99_w01,0. No | 1. Sí
+edumer_students_wide,p17_1_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p17_1_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p17_2_w01,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p17_2_w02,1. Muy en desacuerdo | 2. En desacuerdo | 3. De acuerdo | 4. Muy de acuerdo | 88. No sabe | 99. No responde
+edumer_students_wide,p18_1_w01,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,p18_2_w01,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,p18_3_w01,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,p18_4_w01,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,p18_5_w01,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,p18_6_w01,1. Nunca | 2. Casi nunca | 3. Casi siempre | 4. Siempre | 88. No sabe | 99. No responde
+edumer_students_wide,p19_w01,1. Ninguna importancia | 2. Algo de importancia | 3. Mediana importancia | 4. Mucha importancia | 88. No sabe | 99. No responde
+edumer_students_wide,p19_w02,1. Ninguna importancia | 2. Algo de importancia | 3. Mediana importancia | 4. Mucha importancia | 88. No sabe | 99. No responde
+edumer_students_wide,p20_w01,1. Hombre | 2. Mujer | 3. Otro
+edumer_students_wide,p21_mes_w01,1. Enero | 2. Febrero | 3. Marzo | 4. Abril | 5. Mayo | 6. Junio | 7. Julio | 8. Agosto | 9. Septiembre | 10. Octubre | 11. Noviembre | 12. Diciembre
+edumer_students_wide,p22_1_w01,1. Chile | 2. Otro (¿Cuál?)
+edumer_students_wide,p22_2_w01,1. Chile | 2. Otro (¿Cuál?)
+edumer_students_wide,p22_3_w01,1. Chile | 2. Otro (¿Cuál?)
+edumer_students_wide,p22_otro_1_w01,68. Bolivia | 170. Colombia | 214. República Dominicana | 218. Ecuador | 332. Haití | 484. México | 591. Panamá | 604. Perú | 643. Rusia | 724. España | 840. Estados Unidos | 862. Venezuela
+edumer_students_wide,p22_otro_2_w01,32. Argentina | 36. Australia | 68. Bolivia | 76. Brasil | 152. Chile | 170. Colombia | 214. República Dominicana | 218. Ecuador | 332. Haití | 484. México | 591. Panamá | 604. Perú | 643. Rusia | 724. España | 840. Estados Unidos | 858. Uruguay | 862. Venezuela
+edumer_students_wide,p22_otro_3_w01,32. Argentina | 68. Bolivia | 152. Chile | 170. Colombia | 218. Ecuador | 332. Haití | 484. México | 604. Perú | 724. España | 840. Estados Unidos | 862. Venezuela
+edumer_students_wide,p24_w01,"1. Mapuche | 2. Aimara | 3. Rapa Nui | 4. Quechua | 5. No, a ninguno de las anteriores | 88. No sabe | 99. No responde"
+edumer_students_wide,p25_w01,1. Educación Media | 2. Instituto profesional o Centro de Formación Técnica | 3. Una carrera en la Universidad | 88. No sabe | 99. No responde
+edumer_students_wide,p26_w01,1. No terminó la educación básica | 2. Completó la educación básica | 3. Completó la enseñanza media | 4. Completó estudios en un Instituto Profesional o Centro de Formación Técnica | 5. Completó una carrera en la Universidad | 6. Tiene estudios de posgrado | 88. No sabe | 99. No responde
+edumer_students_wide,p27_w01,1. No terminó la educación básica | 2. Completó la educación básica | 3. Completó la enseñanza media | 4. Completó estudios en un Instituto Profesional o Centro de Formación Técnica | 5. Completó una carrera en la Universidad | 6. Tiene estudios de posgrado | 88. No sabe | 99. No responde
+edumer_students_wide,p28_w01,1. Católico | 2. Evangélico | 3. Protestante | 4. Judío | 5. Creyente no adherente | 6. Ateo | 7. Agnóstico | 8. Ninguna | 88. No sabe | 99. No responde
+edumer_students_wide,p29_w01,1. Nunca | 2. Menos de una vez al año | 3. Una vez al año | 4. Al menos una vez al año | 5. Al menos una vez a la semana | 6. Diario | 88. No sabe | 99. No responde
+edumer_students_wide,p30_w01,1. Entre 0 y 10 libros | 2. Entre 11 y 25 libros | 3. Entre 26 y 100 libros | 4. Entre 100 y 200 libros | 5. Entre 201 y 500 libros | 6. Más de 500 libros | 88. No sabe | 99. No responde

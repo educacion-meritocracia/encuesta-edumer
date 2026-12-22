@@ -79,7 +79,19 @@ diccionario <- function(nombre) {
   )
 }
 
-codebooks <- map(bases, diccionario)
+# Etiquetas de valor de las escalas de respuesta del cuestionario (los .sav no las incluyen).
+# Archivo: data/etiquetas_valor.csv (columnas: base, name, value_label).
+etiquetas_valor <- read.csv("data/etiquetas_valor.csv", stringsAsFactors = FALSE,
+                            fileEncoding = "UTF-8")
+
+agregar_etiquetas <- function(cb) {
+  cb |>
+    left_join(etiquetas_valor, by = c("base", "name"), suffix = c("", "_cuest")) |>
+    mutate(value_label = coalesce(value_label, value_label_cuest)) |>
+    select(-value_label_cuest)
+}
+
+codebooks <- map(bases, diccionario) |> map(agregar_etiquetas)
 ```
 
 ```{r}
